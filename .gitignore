@@ -1,0 +1,21 @@
+# Local/editor/cache
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime/transient
+*.log
+*.jsonl
+*.db
+*.sqlite*
+
+# Heavy non-continuity data
+data_tape*/
+compiled_*/
+proof_artifacts/
+logs/
+runs/
+artifacts/
